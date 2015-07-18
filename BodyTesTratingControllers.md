@@ -1,3 +1,5 @@
+- [ ] 用户体测数据排列评级
+
 ###接口PSOT方法 api/bodytestrating 
 
 ### 参数说明
@@ -10,27 +12,32 @@
 
 ###Request  参数
 
-`{`  
-"userid":"2524001" ,    
-"time":"1407",   
-"type":”all“
-`}`   
+`{`    
+"userid":"2524001" ,      
+"time":"1407",     
+"type":"all"  
+`}`     
 
 ###Response
 
 ##成功
 
-`{`  
-"trating":"1" , 
-"percent":"70%",
- "status":
-`[`
-  "comprehensive":
-   `[`
-     "name" ="tsn",
-     "trating" ="1",
-     "color" = "FFFFF",
-     "description" ="您打败了多少#个用户"
-   `]`
-`]` 
-`}`  
+`{`    
+"trating":"1" ,   
+"percent":"70%",  
+ "status":  
+`[`  
+   `{`  
+     "name" ="tsn",  
+     "trating" ="1",  
+     "color" = "FFFFF",  
+     "description" ="您打败了多少#个用户"  
+   `}`,  
+   `{`  
+     "name" ="tcf",  
+     "trating" ="1",  
+     "color" = "FFFFF",  
+     "description" ="您打败了多少#个用户"  
+   `}`  
+`]`   
+`}`    
