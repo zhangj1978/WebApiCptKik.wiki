@@ -22,26 +22,26 @@
 
 ##成功
 
-`{`    
-"trating":"1" ,   
-"score":"1",  
- "total":"5"    
-"items":
-`[`
-  `{`
-    "name":"纵跳",
-    "percentage":"1",
-    "quantitative":"23.7",
-    "unit": "23",
-    "score":"1"
-  `}`,
-  `{`
-    "name":"俯卧撑",
-    "percentage":"2",
-    "quantitative":"12",
-    "unit": "12",
-    "score":"2"
-  `}`
-`]`
-`}` 
+`{`        
+"trating":"1" ,       
+"score":"1",      
+ "total":"5",        
+"items":  
+`[`  
+  `{`  
+    "name":"纵跳",  
+    "percentage":"1",  
+    "quantitative":"23.7",  
+    "unit": "23",  
+    "score":"1"  
+  `}`,  
+  `{`  
+    "name":"俯卧撑",  
+    "percentage":"2",  
+    "quantitative":"12",  
+    "unit": "12",  
+    "score":"2"  
+  `}`  
+`]`  
+`}`   
 
