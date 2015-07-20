@@ -1,6 +1,6 @@
 - [ ] 身体机能tsn状态展示
 
-###接口PSOT方法 api/function 
+###接口PSOT方法 api/functionTsn 
 
 ### 参数说明
 
