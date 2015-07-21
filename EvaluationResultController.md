@@ -25,5 +25,5 @@
 {
 "color":"#00FF00",
 "result":"正常",
-"description":"一切指标正常，请保持您良好的生活习惯。"
+"description":"良好"
 }
