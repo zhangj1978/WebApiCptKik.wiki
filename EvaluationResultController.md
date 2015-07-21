@@ -20,8 +20,6 @@
 
 ###Response
 
-##成功
-
 {
 "color":"#00FF00",
 "result":"正常",
