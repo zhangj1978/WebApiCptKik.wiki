@@ -34,8 +34,24 @@
     "classnumber": "3-6组",    
     "intermittence":"20-60秒",  
     "number":"15-35次",  
-    "images":"images/半蹲起.jpg",  
-    "titie":"半蹲起"    
+    "images":`[`  
+         `{`  
+           "images/半蹲起.jpg",  
+           "imgges/弹力带颈后臂屈伸.jpg",  
+           "imgges/弹力带深蹲.jpg",  
+           "imgges/弹力带站姿单臂反向飞鸟.jpg",  
+           "imgges/弹力带站姿反向飞鸟.jpg"  
+         `}`  
+             `]`,   
+    "titie":`[`  
+             `{`
+                "半蹲起",
+                "弹力带颈后臂屈伸",
+                "弹力带深蹲",
+                "弹力带站姿单臂反向飞鸟",
+                "弹力带站姿反向飞鸟"
+             `}`
+            `]`  
   `}`      
 `]`,  
 "xlfa":  
