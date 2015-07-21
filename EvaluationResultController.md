@@ -10,7 +10,7 @@
 | time| string| 用户体测时间  | 必填  |
 | type| string| 体测项（共八项） ，如tsn | 必填  |
 
-###Request  参数
+###Request  传入参数
 
 {
 "userid":"2524001",
@@ -18,7 +18,7 @@
 "type":"#type"
 }
 
-###Response
+###Response  返回参数值
 
 {
 "color":"#00FF00",
