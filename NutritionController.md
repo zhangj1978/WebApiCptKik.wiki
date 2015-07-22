@@ -8,14 +8,14 @@
 | --------   | -----:| :----: | :----:|
 | userid| string| 用户输入的ID号  | 必填  |
 | time| string| 用户体测时间  | 必填  |
-| type| string| 请求标识yyfa| 必填  |
+| type| string| 请求标识 0 代表yyfa| 必填  |
 
 ###Request  参数
 
 "usermodel":`{`    
 "userid":"2524001" ,      
 "time":"1407",     
-"type":"yyfa"  
+"type":"0"  
 `}`     
 
 ###Response
