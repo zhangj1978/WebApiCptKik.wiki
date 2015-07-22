@@ -8,7 +8,7 @@
 | --------   | -----:| :----: | :----:|
 | userid| string| 用户输入的ID号  | 必填  |
 | time| string| 用户体测时间  | 必填  |
-| type| string| 请求标识比如输入#type| 必填  |
+| type| string| 请求标识yycf| 必填  |
 
 ###Request  参数
 
