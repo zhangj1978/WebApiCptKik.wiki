@@ -15,7 +15,7 @@
 "usermodel":`{`    
 "userid":"2524001" ,      
 "time":"1407",     
-"type":"ydfa"  
+"type":"0"  
 `}`     
 
 ###Response
