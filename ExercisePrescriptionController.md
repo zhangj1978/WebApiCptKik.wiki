@@ -1,6 +1,6 @@
 - [ ] 运动处方
 
-###接口PSOT方法 api/exercisePrescription
+###接口PSOT方法 api/exerciseprescription
 
 ### 参数说明
 
