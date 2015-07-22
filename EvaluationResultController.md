@@ -1,6 +1,6 @@
 - [ ] 八项体测数据评价及结果
 
-###接口PSOT方法 api/function
+###接口PSOT方法 api/evaluationresult
 
 ### 参数说明
 
