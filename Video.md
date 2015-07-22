@@ -11,7 +11,7 @@
 
 ###Request  
 
-###接口POST方法 api/video?cellphone=? 
+空 
 
 ###Response
 
