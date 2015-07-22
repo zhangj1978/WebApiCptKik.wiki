@@ -8,7 +8,7 @@
 | --------   | -----:| :----: | :----:|
 | userid| string| 用户输入的ID号  | 必填  |
 | time| string| 用户体测时间  | 必填  |
-| type| string| 体测项（共八项） ，如tsn | 必填  |
+| type| string| 请求标识 0 代表 tsn 1 代表 tcf 2 代表 nzzf 3 代表 jz 4 代表 yz 5 代表 ph 6 代表 gmd 7 代表 ages 8 代表 dmyh | 必填  |
 
 ###Request  传入参数
 
