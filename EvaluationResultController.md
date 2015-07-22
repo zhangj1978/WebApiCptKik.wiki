@@ -15,7 +15,7 @@
 "usermodel":{  
 "userid":"2524001",  
 "time":"1407",  
-"type":"#type"  
+"type":"1"  
 }
 
 ###Response  返回参数值
