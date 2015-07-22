@@ -12,17 +12,17 @@
 
 ###Request  参数
 
-`{`    
+"usermodel":`{`    
 "userid":"2524001" ,      
 "time":"1407",     
-"type":"#type"  
+"type":"yycf"  
 `}`     
 
 ###Response
 ## 返回值前面加# 是代表变量值是变化的。
 ##成功
 
-`{`          
+"nutritionmodel":`{`          
     "total":"2246千卡",  
     "food":  
           `[`  
