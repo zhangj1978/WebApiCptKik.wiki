@@ -8,14 +8,14 @@
 | --------   | -----:| :----: | :----:|
 | userid| string| 用户输入的ID号  | 必填  |
 | time| string| 用户体测时间  | 必填  |
-| type| string| 请求标识比如输入#type| 必填  |
+| type| string| 请求标识 0 代表 tcf 1 代表 nzzf 2 代表 jz 3 代表 tsn 4 代表 ph 5 代表 gmd 6 代表 ages 7 代表 dmyh| 必填  |
 
 ###Request  参数
 
 "usermodel":`{`    
 "userid":"2524001" ,      
 "time":"1407",     
-"type":"#type"  
+"type":"0"  
 `}`     
 
 ###Response
