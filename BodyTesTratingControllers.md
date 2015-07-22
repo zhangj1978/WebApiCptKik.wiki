@@ -28,15 +28,13 @@
  "status":  
 `[`  
    `{`  
-     "name" ="tsn",  
-     "trating" ="1",  
-     "color" = "FFFFF",  
+     "name" ="tsn",   
+     "color" = "r",  
      "description" ="您打败了多少#个用户"  
    `}`,  
    `{`  
      "name" ="tcf",  
-     "trating" ="1",  
-     "color" = "FFFFF",  
+     "color" = "y",  
      "description" ="您打败了多少#个用户"  
    `}`  
 `]`   
