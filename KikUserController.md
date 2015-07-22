@@ -3,7 +3,7 @@
 - [ ] 验证手机号和会员编号是否匹配，如果匹配、验证是否绑定openid是否绑定，会员ID如果没绑定进行绑定。
 - [ ] 解除openid与会员ID的绑定。
 
-###接口PSOT方法 api/kikUser?openid=#openid   
+###接口PSOT方法 api/kikuser?openid=#openid   
 
 ### 参数说明
 
