@@ -1,6 +1,6 @@
 - [ ] 身体机能状态展示
 
-###接口PSOT方法 api/function 
+###接口PSOT方法 api/kikequipment 
 
 ### 参数说明
 
