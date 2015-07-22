@@ -27,7 +27,7 @@
             `]`  
 `}`    
 
-###接口PSOT方法 api/kikUser 
+###接口PSOT方法 api/kikuser 
 
 ### 参数说明
 
@@ -59,7 +59,7 @@
 "msg":"失败原因" ,  
 `}` 
 
-###接口PSOT方法 api/kikUser/unpinless?openid=#openid
+###接口PSOT方法 api/kikuser/unpinless?openid=#openid
 
 ### 参数说明
 
