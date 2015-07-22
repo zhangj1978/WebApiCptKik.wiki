@@ -42,7 +42,7 @@
 
 ###Request  参数
 
- usermodel：`{`  
+ "usermodel"：`{`  
 "userid":"2524001" ,    
 "phonenumber":"13840560891",   
 "openid":#openid     
