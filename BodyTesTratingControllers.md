@@ -30,12 +30,12 @@
    `{`  
      "name" ="tsn",   
      "color" = "r",  
-     "description" ="您打败了多少#个用户"  
+     "description" ="正常"  
    `}`,  
    `{`  
      "name" ="tcf",  
      "color" = "y",  
-     "description" ="您打败了多少#个用户"  
+     "description" ="需要增肌"  
    `}`  
 `]`   
 `}`    
