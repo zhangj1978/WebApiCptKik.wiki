@@ -12,7 +12,7 @@
 
 ###Request  传入参数
 
-{  
+"usermodel":{  
 "userid":"2524001",  
 "time":"1407",  
 "type":"#type"  
@@ -21,7 +21,6 @@
 ###Response  返回参数值
 
 {  
-"color":"#00FF00",  
-"result":"正常",  
-"description":"良好"  
+"color":"y",  
+"result":"正常"  
 }
