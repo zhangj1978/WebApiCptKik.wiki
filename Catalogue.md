@@ -13,4 +13,6 @@ kikuser POST 不带URL 参数 POST 验证手机号和会员编号是否匹配，
 
 kikuser/unpinless POST 解除openid与会员ID的绑定。   
 
-nutrition  POST 营养处方   
+nutrition  POST 营养处方 
+
+Video  POST 运动处方视频接口  
