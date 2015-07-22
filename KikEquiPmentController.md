@@ -12,7 +12,7 @@
 
 ###Request  参数
 
-`{`    
+"usermodel":`{`    
 "userid":"2524001" ,      
 "time":"1407",     
 "type":"#type"  
@@ -22,7 +22,7 @@
 
 ##成功
 
-`{`        
+"equipment":`{`        
 "trating":"1" ,       
 "score":"1",      
  "total":"5",        
@@ -32,14 +32,14 @@
     "name":"纵跳",  
     "percentage":"1",  
     "quantitative":"23.7",  
-    "unit": "23",  
+    "unit": "cm",  
     "score":"1"  
   `}`,  
   `{`  
     "name":"俯卧撑",  
     "percentage":"2",  
     "quantitative":"12",  
-    "unit": "12",  
+    "unit": "#unit",  
     "score":"2"  
   `}`  
 `]`  
