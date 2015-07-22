@@ -12,7 +12,7 @@
 
 ###Request  参数
 
-`{`    
+"usermodel":`{`    
 "userid":"2524001" ,      
 "time":"1407",     
 "type":"all"  
@@ -22,7 +22,7 @@
 
 ##成功
 
-`{`    
+"bodytes":`{`    
 "trating":"1" ,   
 "percent":"70%",  
  "status":  
