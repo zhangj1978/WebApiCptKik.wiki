@@ -15,7 +15,7 @@
 
 "useropenid":  
        `{`   
-            "openid" ="#openid"  
+            "openid":"#openid"  
        `}`  
 
 ###Response
@@ -74,7 +74,7 @@
 
 "useropenid":    
        `{`   
-            "openid" ="#openid"    
+            "openid":"#openid"    
        `}`  
   
 ###Response
