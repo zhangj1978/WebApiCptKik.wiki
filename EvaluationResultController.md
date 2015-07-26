@@ -12,16 +12,16 @@
 
 ###Request  传入参数
 
-"usermodel":{  
+"usermodel":`{`    
 "userid":"2524001",  
 "time":"1407",  
 "type":"1"  
-}
+`}`  
 
 ###Response  返回参数值
 "evaluationresultModel":
-{  
+`{`  
 "color":"g",  
-"result":"正常"
-"description":"体魄非常好"  
-}
+"result":"正常",  
+"description":"体魄非常好"    
+`}`  
