@@ -19,8 +19,8 @@
 }
 
 ###Response  返回参数值
-
+"evaluationresultModel":
 {  
-"color":"y",  
+"color":"g",  
 "result":"正常"  
 }
