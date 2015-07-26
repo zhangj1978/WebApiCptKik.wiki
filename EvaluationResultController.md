@@ -22,5 +22,6 @@
 "evaluationresultModel":
 {  
 "color":"g",  
-"result":"正常"  
+"result":"正常"
+"description":"体魄非常好"  
 }
