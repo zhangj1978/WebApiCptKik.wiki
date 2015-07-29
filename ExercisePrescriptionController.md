@@ -55,8 +55,7 @@
 `]`,  
 "xlfa":  
 `[`  
-  `{`  
-     "heartguidance":"心肺功能锻炼指导",   
+  `{`    
      "exerciseitems":  
      `[`  
       `{`  
