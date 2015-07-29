@@ -27,8 +27,7 @@
 "llzd":    
 `[`    
   `{`    
-    "strength":"力量训练指导",     
-    "url":"images/*.jpg",   
+    "strength":"力量训练指导",      
     "frequency":"2-4次/周",    
     "intensity":"30-55%最大力量",    
     "classnumber": "3-6组",    
@@ -58,8 +57,7 @@
 "xlfa":  
 `[`  
   `{`  
-     "heartguidance":"心肺功能锻炼指导",  
-     "url":"images/*.jpg",  
+     "heartguidance":"心肺功能锻炼指导",   
      "exerciseitems":  
      `[`  
       `{`  
