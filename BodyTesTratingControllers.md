@@ -23,8 +23,7 @@
 ##成功
 
 "bodytes":`{`    
-"trating":"1" ,   
-"percent":"70%",  
+"trating":"良好" ,    
  "status":  
 `[`  
    `{`  
