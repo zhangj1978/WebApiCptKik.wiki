@@ -1,4 +1,4 @@
-- [ ] 八项体测数据评价及结果
+- [ ] 七项体测数据评价及结果
 
 ###接口PSOT方法 api/evaluationresult
 
