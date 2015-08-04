@@ -105,17 +105,17 @@
 
 "usermodel":    
        `{`   
-            "userid":"2450012",
-            "phonenumber":"13845067763"  
+            "userid":"2450012",  
+            "phonenumber":"13845067763"    
        `}`  
   
 ###Response
 
 ##成功
-"returnvalue"： 
-`{`  
-"res":"1" 
-`}`  
+"returnvalue"   
+`{`    
+"res":"1"   
+`}`    
 
 ##失败
 
