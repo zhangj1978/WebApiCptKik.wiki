@@ -8,14 +8,14 @@
 | --------   | -----:| :----: | :----:|
 | userid| string| 用户输入的ID号  | 必填  |
 | time| string| 用户体测时间  | 必填  |
-| type| string| 请求标识比如输入all  | 必填  |
+| type| string| 请求标识all代表8  | 必填  |
 
 ###Request  参数
 
 "usermodel":`{`    
 "userid":"2524001" ,      
 "time":"2015-07-20",     
-"type":"all"  
+"type":"8"  
 `}`     
 
 ###Response
