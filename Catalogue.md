@@ -13,7 +13,7 @@ kikuser POST 不带URL 参数 POST 验证手机号和会员编号是否匹配，
 
 kikuser/unpinless POST 解除openid与会员ID的绑定。  
 
-kikuser/sms POST 验证手机号和会员号是否匹配，来判断客户端是否发短信消息。 
+kikuser/sms POST 验证手机号和会员号是否匹配，来判断客户端是否发短信消息。 OK
 
 nutrition  POST 营养处方 
 
