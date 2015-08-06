@@ -22,6 +22,9 @@
 "evaluationresultModel":
 `{`  
 "color":"g",  
-"result":"正常",  
+"result":`[`  
+"您的颈椎前后活动度受限",    
+"您的颈椎左右侧向弯曲度受限",  
+   `]`    
 "description":"体魄非常好"    
 `}`  
